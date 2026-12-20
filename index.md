@@ -5,7 +5,7 @@ title: Home
 
 # The Dim Sum Dispatch
 
-I'm **Lena Zhou**, a Cantonese food writer and newsletter editor based in Guangzhou. I have eight years of experience covering Cantonese restaurants and dim sum culture.
+I'm **Lena Zhou**, a Cantonese food writer and newsletter editor. I am based in Guangzhou, my home city, and I have eight years of experience covering Cantonese restaurants and dim sum culture.
 
 ## Top picks
 
